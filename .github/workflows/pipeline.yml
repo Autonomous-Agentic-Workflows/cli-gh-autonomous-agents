@@ -2,9 +2,9 @@ name: App Pipeline
 
 on:
   push:
-    branches: [main, master]
+    branches: [trunk, main, master]
   pull_request:
-    branches: [main, master]
+    branches: [trunk, main, master]
   workflow_dispatch:
 
 permissions:
